@@ -1,0 +1,388 @@
+{
+  "info": {
+    "_postman_id": "cade8d5a-1302-4744-a0da-83d38ea25102",
+    "name": "TPspotify",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "39838384"
+  },
+  "item": [
+    {
+      "name": "accesstoken",
+      "id": "67f2382d-7758-4f8d-9c43-bfbf93cd670e",
+      "protocolProfileBehavior": {
+        "disabledSystemHeaders": {}
+      },
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/x-www-form-urlencoded",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "https://accounts.spotify.com/api/token?grant_type=client_credentials&client_id=57cf25c01a0c430fa51aabe35f032c19&client_secret=92c288a74ed94da38de2b1d517c3ee96",
+          "protocol": "https",
+          "host": [
+            "accounts",
+            "spotify",
+            "com"
+          ],
+          "path": [
+            "api",
+            "token"
+          ],
+          "query": [
+            {
+              "key": "grant_type",
+              "value": "client_credentials"
+            },
+            {
+              "key": "client_id",
+              "value": "57cf25c01a0c430fa51aabe35f032c19"
+            },
+            {
+              "key": "client_secret",
+              "value": "92c288a74ed94da38de2b1d517c3ee96"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "test",
+      "id": "5653acc1-59f8-468a-a6b9-90e141f9c744",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer BQD2n8yIDF49Jc1DVviHxheIcjUNbNIofLkgKo8m9HlAKSzvrBsb89gnkuHSvMOAlGepD_VQLSM6J79wK1d-hKlkFAuwsCfLzcvB5dAJZNT1gU_8OOJ9PUpX19OEUx7k1TPJbKCUE0U",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "https://api.spotify.com/v1/artists/4Z8W4fKeB5YxbusRsdQVPb",
+          "protocol": "https",
+          "host": [
+            "api",
+            "spotify",
+            "com"
+          ],
+          "path": [
+            "v1",
+            "artists",
+            "4Z8W4fKeB5YxbusRsdQVPb"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Damso",
+      "id": "9de1aaaf-60c0-4ac3-ba8d-c01e60b0f47c",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer BQATcGh7CTZdz1Xxw60jxBnWab8th9dSqIcvzjNiu4qZKWb4jdzeDoxPkO3OZAsYuyOscTLpo6EgLSUXlXkwcTwJ3zpQH29PS-RTCCnVrpNj1G5roPS6uI4dMd-zmEpxs57Y4mp6eUY",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "https://api.spotify.com/v1/artists/2UwqpfQtNuhBwviIC0f2ie",
+          "protocol": "https",
+          "host": [
+            "api",
+            "spotify",
+            "com"
+          ],
+          "path": [
+            "v1",
+            "artists",
+            "2UwqpfQtNuhBwviIC0f2ie"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Damso Albums",
+      "id": "472ffc43-8d0c-4ba3-ac01-479a3326234b",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer BQATcGh7CTZdz1Xxw60jxBnWab8th9dSqIcvzjNiu4qZKWb4jdzeDoxPkO3OZAsYuyOscTLpo6EgLSUXlXkwcTwJ3zpQH29PS-RTCCnVrpNj1G5roPS6uI4dMd-zmEpxs57Y4mp6eUY",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "https://api.spotify.com/v1/artists/2UwqpfQtNuhBwviIC0f2ie/albums",
+          "protocol": "https",
+          "host": [
+            "api",
+            "spotify",
+            "com"
+          ],
+          "path": [
+            "v1",
+            "artists",
+            "2UwqpfQtNuhBwviIC0f2ie",
+            "albums"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Batterie faible 5",
+      "id": "89433edd-21c3-4709-a155-6bd6b4833460",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer BQATcGh7CTZdz1Xxw60jxBnWab8th9dSqIcvzjNiu4qZKWb4jdzeDoxPkO3OZAsYuyOscTLpo6EgLSUXlXkwcTwJ3zpQH29PS-RTCCnVrpNj1G5roPS6uI4dMd-zmEpxs57Y4mp6eUY",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "https://api.spotify.com/v1/albums/4beTtJKeg3ITJsiVuxkiV0/tracks?limit=5",
+          "protocol": "https",
+          "host": [
+            "api",
+            "spotify",
+            "com"
+          ],
+          "path": [
+            "v1",
+            "albums",
+            "4beTtJKeg3ITJsiVuxkiV0",
+            "tracks"
+          ],
+          "query": [
+            {
+              "key": "limit",
+              "value": "5"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Impardonnable",
+      "id": "4f033c82-fdb6-42b2-ac79-7b708f5f1707",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer BQATcGh7CTZdz1Xxw60jxBnWab8th9dSqIcvzjNiu4qZKWb4jdzeDoxPkO3OZAsYuyOscTLpo6EgLSUXlXkwcTwJ3zpQH29PS-RTCCnVrpNj1G5roPS6uI4dMd-zmEpxs57Y4mp6eUY",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "https://api.spotify.com/v1/tracks/6nkFbmDY84a9rejFSbIMdj",
+          "protocol": "https",
+          "host": [
+            "api",
+            "spotify",
+            "com"
+          ],
+          "path": [
+            "v1",
+            "tracks",
+            "6nkFbmDY84a9rejFSbIMdj"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Laylow Top Tracks",
+      "id": "c8ece37c-c6b0-44cb-ad3f-daaf5deaf7d5",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer BQAc-EnpHnih_Dpl3KNVu2dE8jySt0ZLpG1awFG3szBfaiVqMkOyHsNnS3VTDC8MyiFH0sqeJQuIvauHqWbl_xtCCZ9ailLhBKZHta08Ts5lpKRR2ROQKGsygUBdm-Ml-7Eapshp1A0",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "https://api.spotify.com/v1/artists/0LnhY2fzptb0QEs5Q5gM7S/top-tracks",
+          "protocol": "https",
+          "host": [
+            "api",
+            "spotify",
+            "com"
+          ],
+          "path": [
+            "v1",
+            "artists",
+            "0LnhY2fzptb0QEs5Q5gM7S",
+            "top-tracks"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Laylow Maladresse",
+      "id": "8fc0abc8-6bdf-491c-9887-60cfac062029",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer BQATcGh7CTZdz1Xxw60jxBnWab8th9dSqIcvzjNiu4qZKWb4jdzeDoxPkO3OZAsYuyOscTLpo6EgLSUXlXkwcTwJ3zpQH29PS-RTCCnVrpNj1G5roPS6uI4dMd-zmEpxs57Y4mp6eUY",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "https://api.spotify.com/v1/tracks/67Pf31pl0PfjBfUmvYNDCL",
+          "protocol": "https",
+          "host": [
+            "api",
+            "spotify",
+            "com"
+          ],
+          "path": [
+            "v1",
+            "tracks",
+            "67Pf31pl0PfjBfUmvYNDCL"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Hugo Decrypte Podcast",
+      "id": "19e1c955-f877-493f-8480-2beeadf4c058",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer BQAc-EnpHnih_Dpl3KNVu2dE8jySt0ZLpG1awFG3szBfaiVqMkOyHsNnS3VTDC8MyiFH0sqeJQuIvauHqWbl_xtCCZ9ailLhBKZHta08Ts5lpKRR2ROQKGsygUBdm-Ml-7Eapshp1A0",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "https://api.spotify.com/v1/shows/6y1PloEyNsCNJH9vHias4T",
+          "protocol": "https",
+          "host": [
+            "api",
+            "spotify",
+            "com"
+          ],
+          "path": [
+            "v1",
+            "shows",
+            "6y1PloEyNsCNJH9vHias4T"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Hugo Decrypte Podcast 3 épisodes",
+      "id": "9a95141d-10b5-4d8d-8e59-e09b4e231fba",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer BQAc-EnpHnih_Dpl3KNVu2dE8jySt0ZLpG1awFG3szBfaiVqMkOyHsNnS3VTDC8MyiFH0sqeJQuIvauHqWbl_xtCCZ9ailLhBKZHta08Ts5lpKRR2ROQKGsygUBdm-Ml-7Eapshp1A0",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "https://api.spotify.com/v1/shows/6y1PloEyNsCNJH9vHias4T/episodes?limit=3",
+          "protocol": "https",
+          "host": [
+            "api",
+            "spotify",
+            "com"
+          ],
+          "path": [
+            "v1",
+            "shows",
+            "6y1PloEyNsCNJH9vHias4T",
+            "episodes"
+          ],
+          "query": [
+            {
+              "key": "limit",
+              "value": "3"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Hugo Decrypte Podcast 2ème épisode",
+      "id": "f7f3e5c8-94da-4870-a6b0-c5d2a5d95254",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer BQAc-EnpHnih_Dpl3KNVu2dE8jySt0ZLpG1awFG3szBfaiVqMkOyHsNnS3VTDC8MyiFH0sqeJQuIvauHqWbl_xtCCZ9ailLhBKZHta08Ts5lpKRR2ROQKGsygUBdm-Ml-7Eapshp1A0",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "https://api.spotify.com/v1/episodes/6oCwS0PfuHQGtA3ZN3kFjg",
+          "protocol": "https",
+          "host": [
+            "api",
+            "spotify",
+            "com"
+          ],
+          "path": [
+            "v1",
+            "episodes",
+            "6oCwS0PfuHQGtA3ZN3kFjg"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

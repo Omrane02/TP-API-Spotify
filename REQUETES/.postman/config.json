@@ -1,0 +1,14 @@
+{
+  "workspace": {
+    "id": "d65a8d67-d647-48da-8f82-4dbcb6a1d7d5"
+  },
+  "entities": {
+    "collections": [
+      "..\\postman\\collections\\TPspotify.postman_collection.json"
+    ],
+    "environments": [],
+    "specs": [],
+    "flows": [],
+    "globals": []
+  }
+}
